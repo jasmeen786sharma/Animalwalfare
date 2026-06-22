@@ -74,3 +74,11 @@ To run the project on your machine:
 The site uses **GitHub Actions** for automated deployments.
 - **Workflow**: Pushing code changes to the `main` branch automatically triggers the deployment action inside [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
 - **Vite Pathing**: Configured with `base: './'` in `vite.config.js` to ensure assets render perfectly on GitHub Pages subfolder directories.
+
+---
+
+## 📄 Project Documentation
+
+Additional logs and detailed summaries of features and task milestones:
+- **[Walkthrough Logs](walkthrough.md)**: Detailed analysis of layout designs, modal payment architectures, and build verification.
+- **[Task Milestones](task.md)**: Complete checklists tracking development progress.
