@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KindredPaws | Promote Animal Welfare, Adopt Street Dogs & Donate</title>
+  <meta name="description" content="KindredPaws is dedicated to rescuing street dogs, facilitating loving adoptions, supporting local NGOs, and providing educational care resources. Join us in making a difference today.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Glassmorphic Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i data-lucide="heart-handshake"></i></span>
+        <span class="logo-text">KindredPaws</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Our Mission</a>
+        <a href="#adopt" class="nav-link">Adopt</a>
+        <a href="./gallery.html" class="nav-link">Medical Gallery</a>
+        <a href="#donate" class="nav-link">Donate</a>
+        <a href="#resources" class="nav-link">Care Guide</a>
+        <a href="#volunteer" class="nav-link">Volunteer</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#adopt" class="btn btn-secondary nav-cta-btn">Adopt Now</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-accent"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Empowering Street Dogs & Local NGOs</span>
+          </div>
+          <h1>Give a Second Chance to a <span class="text-gradient">Street Hero</span></h1>
+          <p class="hero-description">
+            Thousands of street dogs are waiting for a place to call home. KindredPaws connects loving owners with resilient strays and raises vital funds for NGOs working on the frontlines.
+          </p>
+          <div class="hero-buttons">
+            <a href="#adopt" class="btn btn-primary">
+              <span>Meet the Dogs</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#donate" class="btn btn-outline">
+              <span>Support Our NGO</span>
+              <i data-lucide="heart"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-backdrop"></div>
+          <div class="hero-image-frame">
+            <img src="./public/images/hero-dog.png" alt="Happy rescued street dog smiling in a park" class="hero-img">
+            <div class="hero-card hero-floating-card-1">
+              <div class="card-icon"><i data-lucide="shield-check"></i></div>
+              <div class="card-text">
+                <h4>Fully Vaccinated</h4>
+                <p>Ready to go home</p>
+              </div>
+            </div>
+            <div class="hero-card hero-floating-card-2">
+              <div class="avatar-group">
+                <span class="avatar">🐾</span>
+                <span class="avatar">🐶</span>
+                <span class="avatar">❤️</span>
+              </div>
+              <div class="card-text">
+                <h4>850+ Adoptions</h4>
+                <p>Loved families found</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner">
+      <div class="container stats-container">
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="1250">0</h3>
+          <p class="stat-label">Street Dogs Rescued</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="850">0</h3>
+          <p class="stat-label">Happy Adoptions</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="4500">0</h3>
+          <p class="stat-label">Vaccinations Provided</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="15">0</h3>
+          <p class="stat-label">Active NGO Partners</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Mission Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Core Mission</span>
+          <h2>A Lifeline for Street Dogs and Local NGOs</h2>
+          <p class="section-desc">We bridge the gap between stray dogs, local rescue NGOs, and compassionate people who want to adopt or support the cause.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-icon card-icon-green">
+              <i data-lucide="home"></i>
+            </div>
+            <h3>Direct Adoptions</h3>
+            <p>Skip breeders. We list street dogs currently staying in shelters or foster care, facilitating a transparent, supportive adoption process.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-icon card-icon-orange">
+              <i data-lucide="hand-coins"></i>
+            </div>
+            <h3>Transparent Funding</h3>
+            <p>100% of your donations are funneled directly to verified, registered animal welfare NGOs to cover medical bills, feed, and shelter upgrades.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-icon card-icon-blue">
+              <i data-lucide="stethoscope"></i>
+            </div>
+            <h3>Sterilization & Vaccine Drives</h3>
+            <p>We work with community groups and NGOs to conduct street sterilization and rabies vaccination campaigns to sustainably improve animal welfare.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adoption Portal -->
+    <section id="adopt" class="adopt-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Find Your Companion</span>
+          <h2>Meet Our Rescued Street Heroes</h2>
+          <p class="section-desc">Every dog listed here was rescued from the streets, rehabilitated by our partner NGOs, and is now waiting for a loving home.</p>
+        </div>
+
+        <!-- Filter System -->
+        <div class="adopt-filters-wrapper">
+          <div class="search-bar-wrapper">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="dog-search" placeholder="Search by name, tags, or description...">
+          </div>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Dogs</button>
+            <button class="filter-btn" data-filter="puppy">Puppies</button>
+            <button class="filter-btn" data-filter="adult">Adults</button>
+            <button class="filter-btn" data-filter="special">Special Needs</button>
+          </div>
+        </div>
+
+        <!-- Dog Grid -->
+        <div class="dog-grid" id="dog-grid">
+          <!-- Dog Card 1 (Rocky) -->
+          <div class="dog-card" data-age-group="adult" data-tags="playful, friendly, active">
+            <div class="dog-img-wrapper">
+              <img src="./public/images/dog-rocky.png" alt="Rocky" class="dog-card-img">
+              <span class="dog-badge badge-success">Fully Vaccinated</span>
+            </div>
+            <div class="dog-info">
+              <div class="dog-meta">
+                <span class="dog-name">Rocky</span>
+                <span class="dog-gender-tag"><i data-lucide="mars" class="gender-male"></i> Male</span>
+              </div>
+              <p class="dog-age-breed">2 Years • Indie-Strays Mix</p>
+              <p class="dog-brief">Rocky was rescued after a car accident. He has fully recovered and is full of playful energy. He loves kids and fetches like a pro.</p>
+              <div class="dog-tag-list">
+                <span class="dog-tag">Playful</span>
+                <span class="dog-tag">Friendly</span>
+                <span class="dog-tag">Active</span>
+              </div>
+              <button class="btn btn-secondary btn-full adopt-trigger" data-dog-name="Rocky" data-dog-img="./public/images/dog-rocky.png" data-ngo="SafeHaven Animal Shelter">
+                Adopt Rocky
+              </button>
+            </div>
+          </div>
+
+          <!-- Dog Card 2 (Bella) -->
+          <div class="dog-card" data-age-group="puppy" data-tags="energetic, social, affectionate">
+            <div class="dog-img-wrapper">
+              <img src="./public/images/dog-bella.png" alt="Bella" class="dog-card-img">
+              <span class="dog-badge badge-warning">Puppy Care</span>
+            </div>
+            <div class="dog-info">
+              <div class="dog-meta">
+                <span class="dog-name">Bella</span>
+                <span class="dog-gender-tag"><i data-lucide="venus" class="gender-female"></i> Female</span>
+              </div>
+              <p class="dog-age-breed">4 Months • Stray Pup Mix</p>
+              <p class="dog-brief">Bella was found in a cardboard box during a rainstorm. She is extremely affectionate, loves cuddles, and gets along wonderfully with other dogs.</p>
+              <div class="dog-tag-list">
+                <span class="dog-tag">Energetic</span>
+                <span class="dog-tag">Social</span>
+                <span class="dog-tag">Affectionate</span>
+              </div>
+              <button class="btn btn-secondary btn-full adopt-trigger" data-dog-name="Bella" data-dog-img="./public/images/dog-bella.png" data-ngo="PawRescue NGO">
+                Adopt Bella
+              </button>
+            </div>
+          </div>
+
+          <!-- Dog Card 3 (Luna) -->
+          <div class="dog-card" data-age-group="adult" data-tags="calm, gentle, house-trained">
+            <div class="dog-img-wrapper">
+              <img src="./public/images/dog-luna.png" alt="Luna" class="dog-card-img">
+              <span class="dog-badge badge-success">Vaccinated & Neutered</span>
+            </div>
+            <div class="dog-info">
+              <div class="dog-meta">
+                <span class="dog-name">Luna</span>
+                <span class="dog-gender-tag"><i data-lucide="venus" class="gender-female"></i> Female</span>
+              </div>
+              <p class="dog-age-breed">3 Years • Mixed Indie Breed</p>
+              <p class="dog-brief">Luna is a gentle soul who spent her life near a railway station. She's calm, walks perfectly on a leash, and thrives in quiet, cozy households.</p>
+              <div class="dog-tag-list">
+                <span class="dog-tag">Calm</span>
+                <span class="dog-tag">Gentle</span>
+                <span class="dog-tag">House-trained</span>
+              </div>
+              <button class="btn btn-secondary btn-full adopt-trigger" data-dog-name="Luna" data-dog-img="./public/images/dog-luna.png" data-ngo="Paws & Claws Trust">
+                Adopt Luna
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donate-section">
+      <div class="container donate-container">
+        <div class="donate-text-content">
+          <span class="section-subtitle">Support Our NGO</span>
+          <h2>Your Donation Saves Stray Lives</h2>
+          <p>
+            KindredPaws partners with local registered NGOs to rescue, heal, and feed street dogs. Because we are run by volunteers, <strong>100% of your donation</strong> goes directly to animal care expenses.
+          </p>
+          <div class="donate-perks">
+            <div class="perk-item">
+              <div class="perk-icon"><i data-lucide="check-circle-2"></i></div>
+              <p>Transparent reports on fund utilization sent to you monthly.</p>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon"><i data-lucide="check-circle-2"></i></div>
+              <p>Eligible for tax exemption certificates (80G applicable).</p>
+            </div>
+            <div class="perk-item">
+              <div class="perk-icon"><i data-lucide="check-circle-2"></i></div>
+              <p>Option to sponsor a specific dog's chemotherapy or surgeries.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="donate-card-wrapper">
+          <div class="donate-interactive-card">
+            <div class="donation-header">
+              <h3>Make a Donation</h3>
+              <p>Select amount and help us save street dogs</p>
+            </div>
+
+            <!-- Frequency Toggle -->
+            <div class="freq-toggle-container">
+              <button class="freq-btn active" data-freq="one-time">One-time</button>
+              <button class="freq-btn" data-freq="monthly">Monthly</button>
+            </div>
+
+            <!-- Preset Buttons -->
+            <div class="preset-grid">
+              <button class="preset-btn" data-amount="500">₹500</button>
+              <button class="preset-btn active" data-amount="1000">₹1000</button>
+              <button class="preset-btn" data-amount="2500">₹2500</button>
+              <button class="preset-btn" data-amount="5000">₹5000</button>
+            </div>
+
+            <!-- Custom Input -->
+            <div class="custom-amount-wrapper">
+              <span class="currency-symbol">₹</span>
+              <input type="number" id="custom-donation-input" placeholder="Enter custom amount" min="100" value="1000">
+            </div>
+
+            <!-- Dynamic Impact Tracker -->
+            <div class="impact-display-box" id="impact-display-box">
+              <div class="impact-icon-wrapper"><i data-lucide="sparkles"></i></div>
+              <div class="impact-details">
+                <h4 id="impact-amount-title">A ₹1000 donation provides:</h4>
+                <p id="impact-description">Complete de-worming and primary vaccinations (anti-rabies and 7-in-1) for a rescued street dog.</p>
+              </div>
+            </div>
+
+            <button class="btn btn-primary btn-full" id="donate-submit-btn">
+              <span>Donate Now</span>
+              <i data-lucide="heart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care Resources & Awareness Hub -->
+    <section id="resources" class="resources-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Care & Awareness Hub</span>
+          <h2>Guide to Caring for Street Dogs</h2>
+          <p class="section-desc">Adopting a stray is a rewarding experience. Here are essential resources, medically reviewed by vets, to support you on your parenting journey.</p>
+        </div>
+
+        <div class="resources-banner">
+          <div class="resources-banner-img-container">
+            <img src="./public/images/care-resources.png" alt="Veterinarian checking a dog" class="resources-banner-img">
+          </div>
+          <div class="resources-banner-content">
+            <h3>Download Our Free Pet Guide</h3>
+            <p>Get a comprehensive PDF guide covering street dog behavioral therapy, nutrition checklists, and vaccination cards.</p>
+            <button class="btn btn-secondary" id="download-guide-btn">
+              <span>Download Guide (PDF)</span>
+              <i data-lucide="download"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Care Accordion -->
+        <div class="resources-accordion">
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span><i data-lucide="sparkles" class="accordion-icon-lead"></i> How to help a street dog settle in the first 48 hours?</span>
+              <i data-lucide="chevron-down" class="accordion-chevron"></i>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Street dogs are resilient but can feel overwhelmed in quiet indoor environments. Follow these rules:</p>
+                <ul>
+                  <li><strong>Create a Safe Space:</strong> Set up a dog bed in a quiet corner with a water bowl. Let them choose when to approach you.</li>
+                  <li><strong>Maintain Calm:</strong> Avoid inviting visitors or making loud noises. Let them sleep and adjust.</li>
+                  <li><strong>Established Routine:</strong> Feed them at the exact same times every day to build trust and routine.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span><i data-lucide="syringe" class="accordion-icon-lead"></i> Vaccination & sterilization: What is essential?</span>
+              <i data-lucide="chevron-down" class="accordion-chevron"></i>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Ensuring your pet is vaccinated and sterilized is the most crucial step in street dog care.</p>
+                <ul>
+                  <li><strong>Anti-Rabies:</strong> Must be given immediately if the dog's vaccination history is unknown. Annual boosters are required.</li>
+                  <li><strong>DHLPP (7-in-1 vaccine):</strong> Protects against canine distemper, parvovirus, hepatitis, and leptospirosis.</li>
+                  <li><strong>Sterilization:</strong> Recommended at 6 months of age. It prevents stray population growth and reduces risk of reproductive system cancers.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span><i data-lucide="bone" class="accordion-icon-lead"></i> Feeding and nutrition guidelines</span>
+              <i data-lucide="chevron-down" class="accordion-chevron"></i>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Street dogs have highly adaptable stomachs but require balanced nutrition to recover from stray life deficiencies:</p>
+                <ul>
+                  <li><strong>Transitioning:</strong> Introduce commercial dry kibble slowly. You can mix it with boiled rice and curd (yogurt).</li>
+                  <li><strong>Avoid Toxins:</strong> Never feed onions, garlic, chocolate, grapes, raisins, or cooked chicken bones (which can splinter and damage intestines).</li>
+                  <li><strong>Supplements:</strong> Ask your vet about Omega-3 fatty acids for skin and coat recovery, and Calcium supplements for joint health.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer & Foster Form Section -->
+    <section id="volunteer" class="volunteer-section">
+      <div class="container volunteer-container">
+        <div class="volunteer-header">
+          <span class="section-subtitle">Join the Movement</span>
+          <h2>Become a Volunteer or Foster Caregiver</h2>
+          <p>
+            Don't have space for adoption or funds for donations? You can give your time! NGOs always need volunteers for rescue drives, foster care, social media, and feeding runs.
+          </p>
+          <div class="volunteer-illustration">
+            <div class="rescue-stat-badge">
+              <i data-lucide="users"></i>
+              <div>
+                <h4>150+ Active volunteers</h4>
+                <p>Helping dogs daily</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="volunteer-form-wrapper">
+          <form id="volunteer-form" class="volunteer-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-name">Full Name</label>
+                <input type="text" id="v-name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="v-email">Email Address</label>
+                <input type="email" id="v-email" required placeholder="john@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-phone">Phone Number</label>
+                <input type="tel" id="v-phone" required placeholder="+1 (555) 000-0000">
+              </div>
+              <div class="form-group">
+                <label for="v-role">Preferred Role</label>
+                <select id="v-role" required>
+                  <option value="" disabled selected>Select a role...</option>
+                  <option value="foster">Temporary Foster Parent</option>
+                  <option value="rescue">Rescue Team Assistant</option>
+                  <option value="feeding">Street Feeding Volunteer</option>
+                  <option value="digital">Social Media & Marketing</option>
+                  <option value="admin">Shelter Admin & Clean-up</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="v-message">Tell us why you want to join</label>
+              <textarea id="v-message" rows="4" placeholder="Briefly describe your experience with pets or motivation to volunteer..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Submit Volunteer Application</span>
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <a href="#" class="logo">
+          <span class="logo-icon"><i data-lucide="heart-handshake"></i></span>
+          <span class="logo-text">KindredPaws</span>
+        </a>
+        <p class="footer-desc">
+          KindredPaws is a registered non-profit platform dedicated to raising the standard of stray dog welfare through open adoptions, secure NGO donations, and community education.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">Our Mission</a></li>
+          <li><a href="#adopt">Adopt a Dog</a></li>
+          <li><a href="./gallery.html">Medical Gallery</a></li>
+          <li><a href="#donate">Donate to NGO</a></li>
+          <li><a href="#resources">Care Guides</a></li>
+          <li><a href="#volunteer">Volunteer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive rescue stories, adoption alerts, and medical drive updates.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="news-email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe"><i data-lucide="chevron-right"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 KindredPaws Alliance. All rights reserved. Created with care for animal welfare.</p>
+        <div class="footer-policy-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- Adoption Application Modal -->
+  <div class="modal-overlay" id="adopt-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="adopt-modal-close" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header-with-dog">
+        <img id="modal-dog-img" src="" alt="Adoptable Dog" class="modal-dog-image">
+        <div class="modal-header-text">
+          <h3>Adopt <span id="modal-dog-name">Rocky</span></h3>
+          <p>Facilitated by <span id="modal-dog-ngo">SafeHaven Animal Shelter</span></p>
+        </div>
+      </div>
+      <form id="adopt-application-form" class="modal-form">
+        <input type="hidden" id="modal-dog-input-name" value="">
+        <div class="form-group">
+          <label for="a-name">Your Full Name</label>
+          <input type="text" id="a-name" required placeholder="John Doe">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="a-email">Email Address</label>
+            <input type="email" id="a-email" required placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label for="a-phone">Phone Number</label>
+            <input type="tel" id="a-phone" required placeholder="+1 (555) 000-0000">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="a-experience">Do you have prior pet experience?</label>
+          <select id="a-experience" required>
+            <option value="" disabled selected>Select option...</option>
+            <option value="none">No, first time pet parent</option>
+            <option value="current">Yes, currently own pets</option>
+            <option value="past">Yes, owned pets in the past</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="a-housing">Housing Type</label>
+          <select id="a-housing" required>
+            <option value="" disabled selected>Select housing type...</option>
+            <option value="apartment">Apartment (Rent/Own)</option>
+            <option value="house-yard">House with fenced yard</option>
+            <option value="house-no-yard">House without yard</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="a-notes">Tell us about your home and family schedule</label>
+          <textarea id="a-notes" rows="3" placeholder="Will the dog be alone during the day? Where will they sleep?"></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="a-agree" required>
+          <label for="a-agree">I understand that adoption requires a home-visit from NGO volunteers and vaccination verification.</label>
+        </div>
+        <button type="submit" class="btn btn-secondary btn-full">
+          <span>Submit Adoption Application</span>
+          <i data-lucide="check"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Secure Donation / Payment Modal -->
+  <div class="modal-overlay" id="payment-modal">
+    <div class="modal-card modal-payment-card">
+      <button class="modal-close-btn" id="payment-modal-close" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      
+      <!-- Phase 1: Payment Info -->
+      <div id="payment-phase-input">
+        <div class="payment-modal-header">
+          <div class="heart-pulse-icon"><i data-lucide="heart"></i></div>
+          <h3>Secure Donation</h3>
+          <p>Complete your donation of <strong id="payment-amount-display">₹1000</strong> to save street lives</p>
+        </div>
+        
+        <form id="payment-details-form" class="modal-form">
+          <div class="form-group">
+            <label for="p-name">Donor's Name</label>
+            <input type="text" id="p-name" required placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="p-email">Email (for Tax Receipt)</label>
+            <input type="email" id="p-email" required placeholder="john@example.com">
+          </div>
+          
+          <div class="credit-card-fields">
+            <div class="form-group">
+              <label for="p-card">Card Number</label>
+              <div class="card-input-wrapper">
+                <i data-lucide="credit-card" class="card-brand-icon"></i>
+                <input type="text" id="p-card" required placeholder="4111 2222 3333 4444" maxlength="19">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-expiry">Expiry Date</label>
+                <input type="text" id="p-expiry" required placeholder="MM/YY" maxlength="5">
+              </div>
+              <div class="form-group">
+                <label for="p-cvv">CVV</label>
+                <input type="password" id="p-cvv" required placeholder="123" maxlength="4">
+              </div>
+            </div>
+          </div>
+          
+          <div class="payment-security-notice">
+            <i data-lucide="lock"></i>
+            <span>This is a simulated secure transaction for demonstration purposes.</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-full" id="payment-process-btn">
+            <span>Confirm Payment of <span id="payment-btn-amount">₹1000</span></span>
+            <i data-lucide="shield-check"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Phase 2: Payment Success -->
+      <div id="payment-phase-success" class="hidden text-center">
+        <div class="success-icon-wrapper">
+          <i data-lucide="smile"></i>
+        </div>
+        <h3>Thank You, Generous Soul!</h3>
+        <p class="success-sub">Your payment of <strong id="success-amount-display">₹1000</strong> was successful.</p>
+        <div class="success-card-info">
+          <p>A mock tax receipt and donation details have been sent to: <br><strong id="success-email-display">john@example.com</strong></p>
+          <div class="divider"></div>
+          <p class="quote">"Saving one dog will not change the world, but surely for that one dog, the world will change forever."</p>
+        </div>
+        <button class="btn btn-primary" id="success-close-btn">
+          <span>Go Back to Website</span>
+          <i data-lucide="arrow-left"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- App JS -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

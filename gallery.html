@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Rescue Gallery | KindredPaws</title>
+  <meta name="description" content="View our medical rescue registry of street dogs in recovery. Support local NGOs by sponsoring surgeries, vaccines, and shelter rehabilitation.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="./index.html" class="logo">
+        <span class="logo-icon"><i data-lucide="heart-handshake"></i></span>
+        <span class="logo-text">KindredPaws</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="./index.html#hero" class="nav-link">Home</a>
+        <a href="./index.html#about" class="nav-link">Our Mission</a>
+        <a href="./index.html#adopt" class="nav-link">Adopt</a>
+        <a href="#" class="nav-link active">Medical Gallery</a>
+        <a href="./index.html#donate" class="nav-link">Donate</a>
+        <a href="./index.html#resources" class="nav-link">Care Guide</a>
+        <a href="./index.html#volunteer" class="nav-link">Volunteer</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="./index.html#adopt" class="btn btn-secondary nav-cta-btn">Adopt Now</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Gallery Intro Section -->
+    <section class="gallery-hero-section">
+      <div class="container text-center">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Medical Rescue Registry</span>
+        </div>
+        <h1>Sponsor a <span class="text-gradient">Stray's Recovery</span></h1>
+        <p class="section-desc" style="max-width: 700px; margin: 16px auto 0 auto;">
+          Below are street dogs currently under the care of our partner NGOs. They have been rescued from severe injuries, accidents, or illnesses. You can sponsor their surgeries, food, or medicines to help them walk again.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filters & Registry Grid -->
+    <section class="gallery-registry-section">
+      <div class="container">
+        
+        <!-- Filter Controls -->
+        <div class="adopt-filters-wrapper">
+          <div class="search-bar-wrapper">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="gallery-search" placeholder="Search by name, injury, status, or NGO...">
+          </div>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All Cases</button>
+            <button class="filter-btn" data-filter="critical">Critical Care</button>
+            <button class="filter-btn" data-filter="healing">Recovering</button>
+            <button class="filter-btn" data-filter="puppy">Puppies</button>
+          </div>
+        </div>
+
+        <!-- Registry Cards Grid (13 Cards) -->
+        <div class="gallery-grid" id="gallery-grid">
+          
+          <!-- Animal Card 1 -->
+          <div class="gallery-card-item" data-status="critical" data-ngo="SafeHaven Animal Shelter" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/injured-dog-recovering.png" alt="Bruno" class="gallery-card-img">
+              <span class="status-badge badge-red">Critical Recovery</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Bruno</h3>
+                <span class="ngo-tag">SafeHaven</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="activity"></i> Fractured Front Leg (Accident)</p>
+              <p class="injury-desc">Bruno was found hit by a vehicle on a highway. He underwent surgery to insert a medical pin. He needs wound dressings and pain-relief therapy.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹4,200</strong></span>
+                  <span>Goal: <strong>₹6,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 70%;"></div>
+                </div>
+                <p class="progress-percentage">70% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Bruno" data-goal="6000" data-raised="4200" data-ngo="SafeHaven Animal Shelter" data-animal-img="./public/images/injured-dog-recovering.png">
+                Sponsor Bruno
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 2 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="PawRescue NGO" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/volunteer-injured-care.png" alt="Kalu" class="gallery-card-img">
+              <span class="status-badge badge-orange">Healing / Dressings</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Kalu</h3>
+                <span class="ngo-tag">PawRescue</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="flame"></i> Acid Burn Recovery</p>
+              <p class="injury-desc">Kalu suffered chemical burns on his back. Volunteers apply soothing ointments and bandage him daily. He is making a slow but steady recovery.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹5,000</strong></span>
+                  <span>Goal: <strong>₹8,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 62%;"></div>
+                </div>
+                <p class="progress-percentage">62% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Kalu" data-goal="8000" data-raised="5000" data-ngo="PawRescue NGO" data-animal-img="./public/images/volunteer-injured-care.png">
+                Sponsor Kalu
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 3 -->
+          <div class="gallery-card-item" data-status="puppy" data-ngo="SafeHaven Animal Shelter" data-age-group="puppy">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/puppy-group.png" alt="Sweety" class="gallery-card-img">
+              <span class="status-badge badge-blue">Puppy Care</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Sweety</h3>
+                <span class="ngo-tag">SafeHaven</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="droplets"></i> Malnutrition & Dehydration</p>
+              <p class="injury-desc">Orphaned puppy found abandoned in a drain. Requires pediatric formula, vitamin supplements, and a warm shelter foster box.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹2,100</strong></span>
+                  <span>Goal: <strong>₹3,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 70%;"></div>
+                </div>
+                <p class="progress-percentage">70% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Sweety" data-goal="3000" data-raised="2100" data-ngo="SafeHaven Animal Shelter" data-animal-img="./public/images/puppy-group.png">
+                Sponsor Sweety
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 4 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="Paws & Claws Trust" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/dog-rocky.png" alt="Sheru" class="gallery-card-img">
+              <span class="status-badge badge-orange">Healing / Treatment</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Sheru</h3>
+                <span class="ngo-tag">Paws & Claws</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="shield-alert"></i> Severe Sarcoptic Mange</p>
+              <p class="injury-desc">Sheru had lost 80% of his fur due to skin mite infestation. He is currently receiving medicated sulfur baths and immune system boosters.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹1,500</strong></span>
+                  <span>Goal: <strong>₹4,500</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 33%;"></div>
+                </div>
+                <p class="progress-percentage">33% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Sheru" data-goal="4500" data-raised="1500" data-ngo="Paws & Claws Trust" data-animal-img="./public/images/dog-rocky.png">
+                Sponsor Sheru
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 5 -->
+          <div class="gallery-card-item" data-status="critical" data-ngo="SafeHaven Animal Shelter" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/injured-dog-recovering.png" alt="Julie" class="gallery-card-img">
+              <span class="status-badge badge-red">Critical Recovery</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Julie</h3>
+                <span class="ngo-tag">SafeHaven</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="heart-pulse"></i> Spinal Trauma (Hit & Run)</p>
+              <p class="injury-desc">Rescued with paralyzed hind legs. Julie needs professional laser acupuncture therapy, nerve supplements, and a custom dog wheelchair.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹7,800</strong></span>
+                  <span>Goal: <strong>₹12,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 65%;"></div>
+                </div>
+                <p class="progress-percentage">65% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Julie" data-goal="12000" data-raised="7800" data-ngo="SafeHaven Animal Shelter" data-animal-img="./public/images/injured-dog-recovering.png">
+                Sponsor Julie
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 6 -->
+          <div class="gallery-card-item" data-status="puppy" data-ngo="PawRescue NGO" data-age-group="puppy">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/puppy-group.png" alt="Moti" class="gallery-card-img">
+              <span class="status-badge badge-blue">Puppy Care</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Moti</h3>
+                <span class="ngo-tag">PawRescue</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="check-circle-2"></i> Parvovirus Survivor</p>
+              <p class="injury-desc">Moti survived viral parvo enteritis after 5 days on IV fluids. He is currently recovering his digestive system and gaining weight rapidly.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹3,000</strong></span>
+                  <span>Goal: <strong>₹3,500</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 85%;"></div>
+                </div>
+                <p class="progress-percentage">85% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Moti" data-goal="3500" data-raised="3000" data-ngo="PawRescue NGO" data-animal-img="./public/images/puppy-group.png">
+                Sponsor Moti
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 7 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="SafeHaven Animal Shelter" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/volunteer-injured-care.png" alt="Simba" class="gallery-card-img">
+              <span class="status-badge badge-orange">Healing / Treatment</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Simba</h3>
+                <span class="ngo-tag">SafeHaven</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="shield-alert"></i> Bite Wound Lacerations</p>
+              <p class="injury-desc">Simba got into a fight with a pack of territorial dogs. He had deep lacerations on his neck. His wounds have been stitched and need daily antibiotic washes.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹1,200</strong></span>
+                  <span>Goal: <strong>₹4,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 30%;"></div>
+                </div>
+                <p class="progress-percentage">30% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Simba" data-goal="4000" data-raised="1200" data-ngo="SafeHaven Animal Shelter" data-animal-img="./public/images/volunteer-injured-care.png">
+                Sponsor Simba
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 8 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="Paws & Claws Trust" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/dog-luna.png" alt="Browny" class="gallery-card-img">
+              <span class="status-badge badge-orange">Healing / Treatment</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Browny</h3>
+                <span class="ngo-tag">Paws & Claws</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="scissors"></i> Glass Cut Footpad Injury</p>
+              <p class="injury-desc">Browny stepped on sharp glass in a garbage pile. She had a deep sliced pad. She is on crate rest with protective boots while her pad tissue heals.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹2,000</strong></span>
+                  <span>Goal: <strong>₹2,500</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 80%;"></div>
+                </div>
+                <p class="progress-percentage">80% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Browny" data-goal="2500" data-raised="2000" data-ngo="Paws & Claws Trust" data-animal-img="./public/images/dog-luna.png">
+                Sponsor Browny
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 9 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="PawRescue NGO" data-age-group="puppy">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/dog-bella.png" alt="Daisy" class="gallery-card-img">
+              <span class="status-badge badge-green">Goal Met / Recovered</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Daisy</h3>
+                <span class="ngo-tag">PawRescue</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="check-circle-2"></i> Malnutrition & Parasites</p>
+              <p class="injury-desc">Daisy was found severely starved and anemic. Thanks to sponsors, she received blood building supplements and deworming. She is fully recovered!</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹5,000</strong></span>
+                  <span>Goal: <strong>₹5,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill progress-bar-success" style="width: 100%;"></div>
+                </div>
+                <p class="progress-percentage text-success">100% Goal Met!</p>
+              </div>
+              
+              <button class="btn btn-outline btn-full" disabled style="cursor: not-allowed;">
+                Goal Achieved!
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 10 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="Paws & Claws Trust" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/hero-dog.png" alt="Tiger" class="gallery-card-img">
+              <span class="status-badge badge-orange">Healing / Treatment</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Tiger</h3>
+                <span class="ngo-tag">Paws & Claws</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="eye"></i> Cataract Surgery Recovery</p>
+              <p class="injury-desc">An older street dog who was blind due to cataracts. Funds paid for a surgical lens implant. He can now see and navigate his shelter safely.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹5,500</strong></span>
+                  <span>Goal: <strong>₹7,500</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 73%;"></div>
+                </div>
+                <p class="progress-percentage">73% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Tiger" data-goal="7500" data-raised="5500" data-ngo="Paws & Claws Trust" data-animal-img="./public/images/hero-dog.png">
+                Sponsor Tiger
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 11 -->
+          <div class="gallery-card-item" data-status="puppy" data-ngo="SafeHaven Animal Shelter" data-age-group="puppy">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/puppy-group.png" alt="Golu" class="gallery-card-img">
+              <span class="status-badge badge-blue">Puppy Care</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Golu</h3>
+                <span class="ngo-tag">SafeHaven</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="droplets"></i> Heatstroke & Dehydration</p>
+              <p class="injury-desc">Found collapsed under a metal sheet during a summer heatwave. Requires intensive IV fluid therapy, temperature management, and glucose support.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹1,800</strong></span>
+                  <span>Goal: <strong>₹3,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 60%;"></div>
+                </div>
+                <p class="progress-percentage">60% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Golu" data-goal="3000" data-raised="1800" data-ngo="SafeHaven Animal Shelter" data-animal-img="./public/images/puppy-group.png">
+                Sponsor Golu
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 12 -->
+          <div class="gallery-card-item" data-status="critical" data-ngo="PawRescue NGO" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/injured-dog-recovering.png" alt="Rocky Jr." class="gallery-card-img">
+              <span class="status-badge badge-red">Critical Recovery</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Rocky Jr.</h3>
+                <span class="ngo-tag">PawRescue</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="activity"></i> Distemper Neurological Therapy</p>
+              <p class="injury-desc">Rocky Jr. beat active canine distemper but is left with a nervous tick/twitch in his leg. Needs lifelong vitamin-B, neuro-therapy, and physiotherapy.</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹4,500</strong></span>
+                  <span>Goal: <strong>₹10,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 45%;"></div>
+                </div>
+                <p class="progress-percentage">45% Funded</p>
+              </div>
+              
+              <button class="btn btn-secondary btn-full sponsor-trigger" data-animal-name="Rocky Jr." data-goal="10000" data-raised="4500" data-ngo="PawRescue NGO" data-animal-img="./public/images/injured-dog-recovering.png">
+                Sponsor Rocky Jr.
+              </button>
+            </div>
+          </div>
+
+          <!-- Animal Card 13 -->
+          <div class="gallery-card-item" data-status="healing" data-ngo="Paws & Claws Trust" data-age-group="adult">
+            <div class="gallery-img-wrapper">
+              <img src="./public/images/dog-luna.png" alt="Lucy" class="gallery-card-img">
+              <span class="status-badge badge-green">Goal Met / Recovered</span>
+            </div>
+            <div class="gallery-card-info">
+              <div class="card-title-row">
+                <h3>Lucy</h3>
+                <span class="ngo-tag">Paws & Claws</span>
+              </div>
+              <p class="injury-meta"><i data-lucide="check-circle-2"></i> Chronic Ear Infection</p>
+              <p class="injury-desc">Lucy was rescued with a severe infestation and deep ear canal infection causing loss of balance. Fully treated and ready to go to a foster family!</p>
+              
+              <!-- Progress Bar -->
+              <div class="sponsorship-progress-container">
+                <div class="progress-labels">
+                  <span>Raised: <strong>₹2,000</strong></span>
+                  <span>Goal: <strong>₹2,000</strong></span>
+                </div>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill progress-bar-success" style="width: 100%;"></div>
+                </div>
+                <p class="progress-percentage text-success">100% Goal Met!</p>
+              </div>
+              
+              <button class="btn btn-outline btn-full" disabled style="cursor: not-allowed;">
+                Goal Achieved!
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <a href="./index.html" class="logo">
+          <span class="logo-icon"><i data-lucide="heart-handshake"></i></span>
+          <span class="logo-text">KindredPaws</span>
+        </a>
+        <p class="footer-desc">
+          KindredPaws is a registered non-profit platform dedicated to raising the standard of stray dog welfare through open adoptions, secure NGO donations, and community education.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="./index.html#hero">Home</a></li>
+          <li><a href="./index.html#about">Our Mission</a></li>
+          <li><a href="./index.html#adopt">Adopt a Dog</a></li>
+          <li><a href="#">Medical Gallery</a></li>
+          <li><a href="./index.html#donate">Donate to NGO</a></li>
+          <li><a href="./index.html#resources">Care Guides</a></li>
+          <li><a href="./index.html#volunteer">Volunteer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe to receive rescue stories, adoption alerts, and medical drive updates.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="news-email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe"><i data-lucide="chevron-right"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 KindredPaws Alliance. All rights reserved. Created with care for animal welfare.</p>
+        <div class="footer-policy-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- Sponsor Custom Modal -->
+  <div class="modal-overlay" id="sponsor-modal">
+    <div class="modal-card modal-payment-card">
+      <button class="modal-close-btn" id="sponsor-modal-close" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      
+      <!-- Phase 1: Input Sponsorship Details -->
+      <div id="sponsor-phase-input">
+        <div class="modal-header-with-dog">
+          <img id="modal-sponsor-dog-img" src="" alt="Adoptable Dog" class="modal-dog-image">
+          <div class="modal-header-text">
+            <h3>Sponsor <span id="modal-sponsor-dog-name">Bruno</span></h3>
+            <p>Facilitated by <span id="modal-sponsor-dog-ngo">SafeHaven Animal Shelter</span></p>
+          </div>
+        </div>
+
+        <form id="sponsor-payment-form" class="modal-form">
+          <input type="hidden" id="modal-sponsor-input-name" value="">
+          
+          <div class="form-group">
+            <label for="sp-amount">Sponsorship Amount (INR)</label>
+            <div class="custom-amount-wrapper" style="margin-bottom: 0;">
+              <span class="currency-symbol">₹</span>
+              <input type="number" id="sp-amount" required placeholder="Enter amount to sponsor" min="100" value="1000">
+            </div>
+            <p style="font-size: 0.75rem; color: var(--color-text-light); margin-top: 4px;">Sponsor any amount starting from ₹100.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="sp-name">Your Full Name</label>
+            <input type="text" id="sp-name" required placeholder="John Doe">
+          </div>
+          
+          <div class="form-group">
+            <label for="sp-email">Email Address</label>
+            <input type="email" id="sp-email" required placeholder="john@example.com">
+          </div>
+          
+          <div class="credit-card-fields">
+            <div class="form-group">
+              <label for="sp-card">Card Number</label>
+              <div class="card-input-wrapper">
+                <i data-lucide="credit-card" class="card-brand-icon"></i>
+                <input type="text" id="sp-card" required placeholder="4111 2222 3333 4444" maxlength="19">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sp-expiry">Expiry Date</label>
+                <input type="text" id="sp-expiry" required placeholder="MM/YY" maxlength="5">
+              </div>
+              <div class="form-group">
+                <label for="sp-cvv">CVV</label>
+                <input type="password" id="sp-cvv" required placeholder="123" maxlength="4">
+              </div>
+            </div>
+          </div>
+          
+          <div class="payment-security-notice">
+            <i data-lucide="lock"></i>
+            <span>This is a simulated secure transaction for demonstration purposes.</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-full" id="sponsor-process-btn">
+            <span>Confirm Sponsorship of <span id="sponsor-btn-amount">₹1000</span></span>
+            <i data-lucide="shield-check"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Phase 2: Success Phase -->
+      <div id="sponsor-phase-success" class="hidden text-center" style="padding: 40px 32px 32px 32px;">
+        <div class="success-icon-wrapper" style="background-color: var(--color-success-bg); color: var(--color-success);">
+          <i data-lucide="heart"></i>
+        </div>
+        <h3>Medical Sponsor Registered!</h3>
+        <p class="success-sub">You sponsored <strong id="success-sponsor-dog">Bruno</strong> with <strong id="success-sponsor-amount">₹1,000</strong>!</p>
+        <div class="success-card-info">
+          <p>The NGO will send you recovery logs, surgery status updates, and pictures of their progress to your email: <br><strong id="success-sponsor-email">john@example.com</strong></p>
+          <div class="divider"></div>
+          <p class="quote">"Because of you, a street dog's treatment is possible. Thank you for your kindness!"</p>
+        </div>
+        <button class="btn btn-primary" id="success-sponsor-close-btn">
+          <span>Back to Rescue Registry</span>
+          <i data-lucide="arrow-left"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Gallery JS -->
+  <script type="module" src="./gallery.js"></script>
+</body>
+</html>
